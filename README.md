@@ -41,6 +41,7 @@ youssef@dev:~$ cat focus.txt
 **Architecture & Principles**
 
 <img alt="MVVM" src="https://img.shields.io/badge/MVVM-693CC4?style=for-the-badge" />
+<img alt="MVI" src="https://img.shields.io/badge/MVI-693CC4?style=for-the-badge" />
 <img alt="Clean Architecture" src="https://img.shields.io/badge/Clean_Architecture-693CC4?style=for-the-badge" />
 <img alt="SOLID" src="https://img.shields.io/badge/SOLID-693CC4?style=for-the-badge" />
 
