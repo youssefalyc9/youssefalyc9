@@ -68,6 +68,7 @@ A community app for exploring Egypt. Travelers can share photos, discover destin
 ## 📬 Let's Connect
 
 <div align="center">
+<a href="https://www.linkedin.com/in/youssef-ali-rafat/"><img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge" /></a>
 <a href="https://github.com/youssefalyc9"><img alt="GitHub" src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&amp;logo=github" /></a>
 </div>
 
